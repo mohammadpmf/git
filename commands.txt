@@ -1,0 +1,7 @@
+git init
+git add
+git restore --staged
+git restore
+git status
+git log
+git reset --hard
