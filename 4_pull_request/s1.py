@@ -1,9 +1,9 @@
 def print1():
-    pass
+    print(1)
 def print2():
-    pass
+    print(2)
 def print3():
-    pass
+    eval("print(3)")
 def print4():
     pass
 def print5():
