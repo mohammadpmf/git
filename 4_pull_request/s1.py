@@ -1,9 +1,11 @@
+from constants import *
+
 def print1():
-    print(1)
+    print(ALI1)
 def print2():
-    print(2)
+    print(ALI2)
 def print3():
-    print(3)
+    print(ALI3)
 def print4():
     print(4)
 def print5():
