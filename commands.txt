@@ -1,7 +1,26 @@
 git init
-git add
-git restore --staged
-git restore
+git add "file_name"
+git add .
+git restore --staged "file_name"
+git restore "file_name"
 git status
+git commit -m "commit_message"
+git tag -a "tag_name" -m "commit_message"
 git log
+git log --oneline
+git log --graph
+git log --oneline --graph --all   =>   git goal
 git reset --hard
+git reset --soft
+git reset --mixed
+git remote add origin "online_repository_address"
+git remote
+git remote -v
+git clone
+git push origin "branch_name"
+git pull origin "branch_name"
+git switch -C "branch_name"
+git switch "branch_name"
+git branch -d "branch_name"
+git checkout "branch_name"
+git push origin --delete "online_branch"
