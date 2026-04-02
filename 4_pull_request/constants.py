@@ -1,0 +1,2 @@
+SARA1=25
+SARA2="OK"
