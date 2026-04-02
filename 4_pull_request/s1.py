@@ -3,7 +3,7 @@ def print1():
 def print2():
     print(2)
 def print3():
-    eval("print(3)")
+    print(3)
 def print4():
     pass
 def print5():
