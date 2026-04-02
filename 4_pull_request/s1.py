@@ -5,9 +5,9 @@ def print2():
 def print3():
     print(3)
 def print4():
-    pass
+    print(4)
 def print5():
-    pass
+    print(5)
 
 print1()
 print2()
