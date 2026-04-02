@@ -7,9 +7,9 @@ def print2():
 def print3():
     print(ALI3)
 def print4():
-    print(4)
+    print(SARA1)
 def print5():
-    print(5)
+    print(SARA2)
 
 print1()
 print2()
