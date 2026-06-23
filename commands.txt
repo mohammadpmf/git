@@ -24,3 +24,4 @@ git switch "branch_name"
 git branch -d "branch_name"
 git checkout "branch_name"
 git push origin --delete "online_branch"
+
