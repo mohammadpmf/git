@@ -16,7 +16,7 @@ git reset --mixed
 git remote add origin "online_repository_address"
 git remote
 git remote -v
-git clone
+git clone "remote_address"
 git push origin "branch_name"
 git pull origin "branch_name"
 git switch -C "branch_name"
